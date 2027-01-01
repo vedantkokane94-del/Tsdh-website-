@@ -252,6 +252,29 @@ nav .t{white-space:nowrap;padding:10px 9px;font-size:13.5px}nav{order:2;margin-l
 :root[data-theme="dark"] .arw-badge-pending{background:rgba(245,160,77,.18);color:#FCD34D;border-color:rgba(245,160,77,.42)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .arw-badge-pending{background:rgba(245,160,77,.18);color:#FCD34D;border-color:rgba(245,160,77,.42)}}
 @media (min-width:640px){.arw-stages{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:820px) and (max-width:1080px){nav .t{padding:8px 6px;font-size:12.5px}}
+.ar26-stats{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 28px}
+.ar26-stat{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--org);border-radius:14px;padding:18px;text-align:center}
+.ar26-stat b{display:block;font-size:clamp(24px,4vw,32px);font-weight:800;color:var(--navy);line-height:1.15}
+.ar26-stat span{display:block;margin-top:4px;font-size:13.5px;color:var(--mut);font-weight:600}
+.ar26-sub{margin:32px 0 14px;font-size:20px;font-weight:800;color:var(--ink)}
+.ar26-hl{display:grid;grid-template-columns:1fr;gap:16px}
+.ar26-hl .c{display:flex;flex-direction:column;align-items:flex-start}
+.ar26-hl .ico{margin-bottom:10px}
+.steps.ar26-road{grid-template-columns:1fr;row-gap:22px;margin-bottom:32px}
+.steps.ar26-road::before{display:none}
+.ar26-road .st2 span{width:auto;min-width:74px;padding:0 14px;border-radius:999px;font-size:13px;box-shadow:0 0 0 6px var(--soft)}
+.ar26-meta{display:grid;grid-template-columns:1fr;gap:16px}
+.ar26-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ar26-pill{background:var(--soft);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600;color:var(--ink)}
+.partner-card{max-width:680px;margin:24px auto 0;background:#fff;color:#14213D;border:1px solid var(--line);border-radius:18px;padding:32px 24px;text-align:center;box-shadow:0 10px 30px rgba(18,48,107,.1)}
+.partner-logo-wrap{display:flex;justify-content:center;align-items:center;margin:0 auto 18px}
+.partner-logo-wrap img{width:100%;max-width:340px;height:auto;display:block;object-fit:contain}
+.partner-card h3{font-size:22px;font-weight:800;color:#12306B;margin:0 0 10px}
+.partner-card p{margin:0 auto 22px;max-width:54ch;color:#55627D;font-size:15px;line-height:1.65}
+.partner-card .btn{display:inline-block}
+@media (min-width:640px){.ar26-stats{grid-template-columns:repeat(3,minmax(0,1fr))}.ar26-hl{grid-template-columns:repeat(2,minmax(0,1fr))}.ar26-meta{grid-template-columns:repeat(2,minmax(0,1fr))}.steps.ar26-road{grid-template-columns:repeat(3,minmax(0,1fr));position:relative}.steps.ar26-road::before{display:block;left:16%;right:16%}}
+@media (min-width:960px){.ar26-hl{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style><script>
 var BANNER_EXPIRES="2027-01-05";
 document.documentElement.classList.add('js');
@@ -265,6 +288,7 @@ try{var _d=localStorage.getItem('tsdh-ann-dismissed');if(_d&&(Date.now()-Number(
 <li><a class="t" href="#top">Home</a></li>
 <li><button class="t">About Us ▾</button><div class="dd"><h3>About Us</h3><p>Who we are and why we exist.</p><a href="#about">About T.S.D.H.</a><a href="#impact">Our Impact</a><a href="#team">Core team</a><a href="#about">Vision and mission</a></div></li>
 <li><button class="t">Programs ▾</button><div class="dd"><h3>Programs</h3><p>Learn by building real projects.</p><a href="#programs">Expert sessions</a><a href="#moments">Moments</a><a href="#news">Announcements</a><a href="#wins">Student projects</a></div></li>
+<li><a class="t" href="#ai-ready">AI Ready</a></li>
 <li><button class="t">Domains ▾</button><div class="dd"><h3>Domains</h3><p>Pick a path and start building.</p><a href="#domains">App development</a><a href="#domains">Web and software</a><a href="#domains">AI and ML</a><a href="#domains">Cloud</a></div></li>
 <li><button class="t">Gallery ▾</button><div class="dd"><h3>Gallery</h3><p>Moments from our sessions.</p><a href="#gallery">Hub opening session</a><a href="#gallery">Doubt resolution session</a><a href="#photobooth">TSDH Photo Booth</a></div></li>
 <li><a class="t" href="#wins">Achievements</a></li>
@@ -330,6 +354,70 @@ try{var _d=localStorage.getItem('tsdh-ann-dismissed');if(_d&&(Date.now()-Number(
   </div>
   <div id="arw-wall" class="arw-wall" aria-label="Certified students wall"></div>
 </div>
+</div></section>
+<section id="ai-ready" class="alt" aria-labelledby="ar26-title"><div class="w">
+  <p class="arw-k">26 December 2026 &middot; Google Meet</p>
+  <h2 id="ar26-title">AI Ready Workshop: From Students to AI Enabled Professionals</h2>
+  <p class="lead">Online workshop held on 26 December 2026 on Google Meet, with Vedant Kokane as speaker and host, on using AI with purpose, judgement and responsibility.</p>
+  <div class="ar26-stats" role="region" aria-label="AI Ready Workshop statistics">
+    <div class="ar26-stat"><b>25+</b><span>Colleges</span></div>
+    <div class="ar26-stat"><b>4.6/5</b><span>Average rating</span></div>
+    <div class="ar26-stat"><b>41 of 42</b><span>Rated it 4 or 5</span></div>
+  </div>
+  <h3 class="ar26-sub">Workshop Highlights</h3>
+  <div class="ar26-hl" role="region" aria-label="Workshop highlights">
+    <article class="c">
+      <span class="ico" style="background:#2F6BFF;box-shadow:0 6px 18px #2F6BFF66"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span>
+      <h3>Better Prompting</h3>
+    </article>
+    <article class="c">
+      <span class="ico" style="background:#10B981;box-shadow:0 6px 18px #10B98166"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+      <h3>Trust, but Verify</h3>
+    </article>
+    <article class="c">
+      <span class="ico" style="background:#F5A623;box-shadow:0 6px 18px #F5A62366"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+      <h3>Smart Automation</h3>
+    </article>
+    <article class="c">
+      <span class="ico" style="background:#8B5CF6;box-shadow:0 6px 18px #8B5CF666"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 13h.01M15 13h.01M9 16h6"/></svg></span>
+      <h3>Building AI Agents</h3>
+    </article>
+  </div>
+  <h3 class="hw">30-60-90 Day Roadmap</h3>
+  <div class="steps ar26-road" role="region" aria-label="30-60-90 day roadmap timeline">
+    <div class="st2"><span>30 Days</span><h3>Learn</h3></div>
+    <div class="st2"><span>60 Days</span><h3>Build</h3></div>
+    <div class="st2"><span>90 Days</span><h3>Show</h3></div>
+  </div>
+  <div class="ar26-meta">
+    <div class="c">
+      <h3>Organising Team</h3>
+      <div class="ar26-pills">
+        <span class="ar26-pill">Vedant Kokane</span>
+        <span class="ar26-pill">Abhay Donde</span>
+        <span class="ar26-pill">Shreya Gomsale</span>
+        <span class="ar26-pill">Chaitanya Pagar</span>
+      </div>
+    </div>
+    <div class="c">
+      <h3>Supported By</h3>
+      <div class="ar26-pills">
+        <span class="ar26-pill">ACES SVIT</span>
+        <span class="ar26-pill">SVIT Nashik</span>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section id="partner" aria-labelledby="partner-title"><div class="w">
+  <h2 id="partner-title">Our Community Partner</h2>
+  <div class="partner-card">
+    <div class="partner-logo-wrap">
+      <img src="assets/gdg-pravara-svit.png" width="576" height="269" loading="lazy" decoding="async" alt="Google Developer Groups On Campus · Pravara SVIT logo">
+    </div>
+    <h3>GDG On Campus, Pravara SVIT</h3>
+    <p>TSDH is proud to partner with Google Developer Groups On Campus, Pravara SVIT. Together we help students learn, build and grow through tech events and hands-on learning.</p>
+    <a class="btn" href="https://gdg.community.dev/gdg-on-campus-sir-visvesvaraya-institute-of-technology-nasik-india/" target="_blank" rel="noopener noreferrer" aria-label="Join GDG On Campus, Pravara SVIT (opens in a new tab)">Join GDG</a>
+  </div>
 </div></section>
 <section id="domains" class="alt"><div class="w"><h2>Domains</h2><p class="lead">Every domain has a mentor and student coordinators. Choose one and start building.</p>
 <div class="g"><div class="c"><div class="ic">&lt;/&gt;</div><h3>Web and software</h3><p>Front end, back end and tools.</p></div><div class="c"><div class="ic">App</div><h3>App development</h3><p>Android apps in Java and XML.</p></div><div class="c"><div class="ic">AI</div><h3>AI and ML</h3><p>Models, data and agents.</p></div><div class="c"><div class="ic">Cl</div><h3>Cloud</h3><p>Deploy and host what you build.</p></div><div class="c"><div class="ic">Eng</div><h3>Engineering</h3><p>Hardware and systems projects.</p></div><div class="c"><div class="ic">Co</div><h3>Community</h3><p>Events, media and outreach.</p></div></div></div></section>
